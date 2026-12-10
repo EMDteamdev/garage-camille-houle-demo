@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Pipeline · Gestion Garage Camille Houle</title>
+<link rel="icon" type="image/png" href="../img/logo-gch-320.png">
+<link rel="stylesheet" href="../fonts/fonts.css?v=1">
+<link rel="stylesheet" href="gestion.css?v=3">
+</head>
+<body data-page="pipeline">
+<div class="app">
+  <aside class="cote">
+    <a class="marque" href="index.html"><img src="../img/logo-gch-320.png" alt="Garage Camille Houle" width="64" height="64"><span>Gestion<small>Garage Camille Houle</small></span></a>
+    <nav aria-label="Gestion">
+      <a href="index.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 11l2.5-6h9L17 11v4.5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V11z"/><path d="M3 11h4l1 2h4l1-2h4"/></svg><span>Demandes du site</span><b class="pastille" data-badge hidden></b></a>
+      <a href="pipeline.html" aria-current="page"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="4" height="14" rx="1"/><rect x="8" y="3" width="4" height="10" rx="1"/><rect x="13" y="3" width="4" height="6" rx="1"/></svg><span>Pipeline</span></a>
+    </nav>
+    <div class="bas-cote">
+      <span class="demo">Démo · données fictives</span>
+      <a href="../index.html">Voir le site public</a>
+      <button type="button" data-reset>Réinitialiser la démo</button>
+    </div>
+  </aside>
+  <main>
+    <header class="tete">
+      <div><h1>Pipeline <em>de l'atelier</em></h1><p>Du premier appel à la livraison. Glissez une carte d'une colonne à l'autre, ou utilisez les flèches.</p></div>
+      <div class="total" data-total></div>
+    </header>
+    <section class="colonnes" data-colonnes></section>
+  </main>
+</div>
+<div class="voile" data-voile hidden></div>
+<aside class="fiche" data-fiche hidden aria-label="Détail"></aside>
+<div class="toast" data-toast role="status"></div>
+<script src="gestion.js?v=2" defer></script>
+</body>
+</html>
